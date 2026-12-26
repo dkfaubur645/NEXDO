@@ -459,7 +459,7 @@ export class AppUpdateManager {
         header: {
           'Accept': 'application/json, text/plain, */*',
           'Cache-Control': 'no-cache',
-          'User-Agent': 'Lindo-Harmony/' + AppUpdateManager.CURRENT_VERSION
+          'User-Agent': 'NEXDO-Harmony/' + AppUpdateManager.CURRENT_VERSION
         },
         expectDataType: http.HttpDataType.STRING,
         connectTimeout: 7000,
@@ -494,7 +494,7 @@ export class AppUpdateManager {
         method: http.RequestMethod.GET,
         header: {
           'Accept': 'text/html',
-          'User-Agent': 'Lindo-Harmony/' + AppUpdateManager.CURRENT_VERSION
+          'User-Agent': 'NEXDO-Harmony/' + AppUpdateManager.CURRENT_VERSION
         },
         expectDataType: http.HttpDataType.STRING,
         maxLimit: 65536,
@@ -679,7 +679,7 @@ export class AppUpdateManager {
     } catch (err) {
       info.errorMessage = err instanceof ReleaseCheckRejectedError
         ? '检查过于频繁，请稍后再试'
-        : '暂时无法获取测试版本，请稍后重试。也可打开华为应用市场，在「应用尝鲜」中查找 Lindo。';
+        : '暂时无法获取测试版本，请稍后重试。也可打开华为应用市场，在「应用尝鲜」中查找 NEXDO。';
     } finally {
       try {
         req?.destroy();
@@ -740,7 +740,7 @@ export class AppUpdateManager {
         : (AppUpdateManager.GITHUB_LATEST_RELEASE_API + '?_t=' + Date.now().toString());
       const reqHeaders: Record<string, string> = {
         'Accept': 'application/vnd.github+json',
-        'User-Agent': 'Lindo-Harmony/' + AppUpdateManager.CURRENT_VERSION
+        'User-Agent': 'NEXDO-Harmony/' + AppUpdateManager.CURRENT_VERSION
       };
       if (cachedPair !== undefined && cachedPair[0].length > 0) {
         reqHeaders['If-None-Match'] = cachedPair[0];
@@ -834,7 +834,7 @@ export class AppUpdateManager {
         : (AppUpdateManager.GITHUB_RELEASES_LIST_API + '&_t=' + Date.now().toString());
       const reqHeaders: Record<string, string> = {
         'Accept': 'application/vnd.github+json',
-        'User-Agent': 'Lindo-Harmony/' + AppUpdateManager.CURRENT_VERSION
+        'User-Agent': 'NEXDO-Harmony/' + AppUpdateManager.CURRENT_VERSION
       };
       if (cachedPair !== undefined && cachedPair[0].length > 0) {
         reqHeaders['If-None-Match'] = cachedPair[0];

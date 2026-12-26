@@ -252,7 +252,7 @@ export struct LindoAppUpdateDialog {
             }
             Text(
               this.isPreview()
-                ? '请使用加入测试的华为账号。若无法跳转，请在华为应用市场「应用尝鲜」中查找 Lindo。'
+                ? '请使用加入测试的华为账号。若无法跳转，请在华为应用市场「应用尝鲜」中查找 NEXDO。'
                 : this.hasHapDownload()
                 ? '前往 GitHub Release 下载新版未签名 .hap，保留原包名自签覆盖安装即可保留全部本地数据。'
                 : '当前 Release 尚未附带鸿蒙 .hap 安装包，可先前往 GitHub 查看更新说明。'

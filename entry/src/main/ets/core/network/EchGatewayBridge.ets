@@ -354,7 +354,7 @@ export class EchGatewayBridge {
       return '已关闭 · 跟随系统网络';
     }
     if (s.mode === 'ech_force_direct' && s.vpnLockdownYielded && !s.active) {
-      return '当前 VPN 禁止绕过 · 已回退代理通道（可将代理切为全局模式或对 Lindo 分应用放行）';
+      return '当前 VPN 禁止绕过 · 已回退代理通道（可将代理切为全局模式或对 NEXDO 分应用放行）';
     }
     if (s.mode === 'smart_auto' && (s.vpnActive || s.upstreamFakeIpDetected || s.vpnLockdownYielded) && !s.active) {
       if (s.upstreamFakeIpDetected) {

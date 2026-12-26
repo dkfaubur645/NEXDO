@@ -5,7 +5,7 @@ import { Want } from '@kit.AbilityKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
 const TAG: string = 'LinDoUiTest';
-const BUNDLE_NAME: string = 'do.linux.lindo';
+const BUNDLE_NAME: string = 'com.nexdo.app';
 const ENTRY_ABILITY: string = 'EntryAbility';
 
 async function sleep(ms: number): Promise<void> {

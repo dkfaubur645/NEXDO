@@ -2908,7 +2908,7 @@ export class DiscourseClient {
     const msgHeaders: Map<string, string> = new Map<string, string>();
     msgHeaders.set('Content-Type', 'application/x-www-form-urlencoded; charset=UTF-8');
     const msgBody: string =
-      'message=' + encodeURIComponent('Lindo 诊断日志') +
+      'message=' + encodeURIComponent('NEXDO 诊断日志') +
       '&' + encodeURIComponent('upload_ids[]') + '=' + encodeURIComponent(upRes.data.uploadId.toString());
     const msgResp: BridgeHttpResponse = await ArkWebApiBridge.shared().executeHttp(
       DiscourseClient.BASE_URL + '/chat/' + channelId.toString() + '.json',
@@ -5772,7 +5772,7 @@ export class DiscourseClient {
       const nonce: string = DiscourseClient.randomHex(16);
       const clientId: string = 'lindo_hm_qr_' + DiscourseClient.randomHex(8);
       const body: string = [
-        'application_name=' + encodeURIComponent('Lindo QR Login'),
+        'application_name=' + encodeURIComponent('NEXDO QR Login'),
         'client_id=' + encodeURIComponent(clientId),
         'scopes=' + encodeURIComponent('one_time_password'),
         'public_key=' + encodeURIComponent(publicPem),

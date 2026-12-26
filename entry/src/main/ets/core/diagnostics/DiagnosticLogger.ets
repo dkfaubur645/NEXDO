@@ -768,7 +768,7 @@ export class DiagnosticLogger {
       }
     }
     lines.push(
-      '=== Lindo HarmonyOS Diagnostic Log (v' +
+      '=== NEXDO HarmonyOS Diagnostic Log (v' +
         DiagnosticLogger.runtimeVersionName +
         ' build ' +
         DiagnosticLogger.runtimeBuildNumber.toString() +

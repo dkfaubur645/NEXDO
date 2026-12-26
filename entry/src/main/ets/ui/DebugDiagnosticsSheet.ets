@@ -309,7 +309,7 @@ export struct DebugDiagnosticsSheet {
 
   private buildScopedReport(): string {
     const lines: string[] = [
-      '=== Lindo HarmonyOS Diagnostic Report ===',
+      '=== NEXDO HarmonyOS Diagnostic Report ===',
       'Version: ' + LinDoCopy.VERSION_LABEL + ' (' + LinDoCopy.BUILD_NUMBER.toString() + ')',
       'Filter: ' + this.activeCategory,
       'Network: ' + (this.networkOnline ? 'online' : 'offline'),
@@ -608,7 +608,7 @@ export struct DebugDiagnosticsSheet {
         // 状态概览条（版本 + 条数 + 状态圆点胶囊）
         Column({ space: 8 }) {
           Row({ space: 8 }) {
-            Text('Lindo ' + DiagnosticLogger.getRuntimeVersionLabel() + ' · ' + this.logs.length.toString() + ' 条')
+            Text('NEXDO ' + DiagnosticLogger.getRuntimeVersionLabel() + ' · ' + this.logs.length.toString() + ' 条')
               .fontSize(12)
               .fontColor(this.palette.inkSecondary)
               .layoutWeight(1)

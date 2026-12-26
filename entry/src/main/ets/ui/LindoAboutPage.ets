@@ -140,7 +140,7 @@ export struct LindoAboutPage {
           }
         })
 
-        Text(this.showLicenses ? '开源许可' : '关于 Lindo')
+        Text(this.showLicenses ? '开源许可' : '关于 NEXDO')
           .fontSize(17)
           .fontWeight(FontWeight.Bold)
           .fontColor(this.palette.inkPrimary)
@@ -276,7 +276,7 @@ export struct LindoAboutPage {
                 .textAlign(TextAlign.Center)
                 .padding({ left: 24, right: 24 })
 
-              Text('问题与建议反馈：请站内搜索 @jedilus 进行私信，或在 GitHub 提交 Issue')
+              Text('问题与建议反馈：请在 GitHub 提交 Issue；本应用基于 @jedilus 的 LinDo 鸿蒙端修改')
                 .fontSize(12.5)
                 .lineHeight(19)
                 .fontColor(this.palette.inkSecondary)
@@ -285,7 +285,7 @@ export struct LindoAboutPage {
                 .padding({ left: 24, right: 24 })
 
               Row({ space: 4 }) {
-                Text('Maintained by')
+                Text('Based on LinDo by')
                   .fontSize(12.5)
                   .fontColor(this.palette.inkTertiary)
                 Text('@jedilus')
@@ -346,7 +346,7 @@ export struct LindoAboutPage {
             .width('100%')
             .padding({ left: 16, right: 16, top: 14, bottom: 14 })
             .onClick(() => {
-              this.onOpenWebUrl('https://github.com/lucaslus/LinDo', 'Lindo 项目主页');
+              this.onOpenWebUrl('https://github.com/docomola/NEXDO', 'NEXDO 项目主页');
             })
 
             Divider().color(this.palette.hairline).strokeWidth(0.5).margin({ left: 50, right: 16 })
@@ -366,7 +366,7 @@ export struct LindoAboutPage {
             .width('100%')
             .padding({ left: 16, right: 16, top: 14, bottom: 14 })
             .onClick(() => {
-              this.onOpenWebUrl('https://github.com/lucaslus/LinDo/issues', '问题与建议反馈');
+              this.onOpenWebUrl('https://github.com/docomola/NEXDO/issues', '问题与建议反馈');
             })
 
             Divider().color(this.palette.hairline).strokeWidth(0.5).margin({ left: 50, right: 16 })

@@ -492,7 +492,7 @@ export default function networkPolicyAndBridgeTest(): void {
       expect(NetworkPolicyEngine.getCf429SessionHits()).assertEqual(0);
     });
 
-    const previewJson = '{"schemaVersion":1,"channel":"appgallery-preview","bundleName":"do.linux.lindo.preview",' +
+    const previewJson = '{"schemaVersion":1,"channel":"appgallery-preview","bundleName":"com.nexdo.app.preview",' +
       '"enabled":true,"versionCode":1001207,"versionName":"1.1.66-beta.4","taskId":"0123456789abcdef0123456789abcdef",' +
       '"startsAt":"2026-12-18T01:00:00Z","endsAt":"2026-12-19T01:00:00Z","releaseNotes":["优化滚动"]}';
     const previewStart = Date.parse('2026-12-18T01:00:00Z');
@@ -510,7 +510,7 @@ export default function networkPolicyAndBridgeTest(): void {
 
     it('galleryPreview_disabledNeverOffersUpdate', 0, () => {
       const disabled = HarmonyPreview.parse('{"schemaVersion":1,"channel":"appgallery-preview",' +
-        '"bundleName":"do.linux.lindo.preview","enabled":false}');
+        '"bundleName":"com.nexdo.app.preview","enabled":false}');
       expect(disabled.available(1001206, previewStart)).assertFalse();
       expect(disabled.linkFor(HarmonyPreview.parse(previewJson), 1001206, previewStart)).assertEqual('');
     });
@@ -532,7 +532,7 @@ export default function networkPolicyAndBridgeTest(): void {
       const invalid: string[] = [
         '<html>404</html>', 'null', '[]', previewJson.replace('1001207', '"1001207"'),
         previewJson.replace('true', '"true"'), previewJson.replace('1001207', '10.5'),
-        previewJson.replace('do.linux.lindo.preview', 'do.linux.lindo'),
+        previewJson.replace('com.nexdo.app.preview', 'com.nexdo.app'),
         previewJson.replace('appgallery-preview', 'stable'), previewJson.replace('2026-12-19', '2026-12-17'),
         previewJson.replace('2026-12-19', '2026-11-31'), previewJson.replace('01234567', 'bad&code='),
         previewJson.replace('["优化滚动"]', '[1]'), previewJson.replace('优化滚动', 'a'.repeat(121)),

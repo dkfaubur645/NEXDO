@@ -1134,7 +1134,7 @@ struct Index {
       const now: number = Date.now();
       if (now - this.lastRootBackPressMs > 2000) {
         this.lastRootBackPressMs = now;
-        this.showToast('再按一次退出 Lindo');
+        this.showToast('再按一次退出 NEXDO');
         return true;
       }
     }
@@ -2074,7 +2074,7 @@ struct Index {
       }
     } catch (_err) {
       if (seq === this.updateOpenSeq && this.showUpdateDialog) {
-        this.showToast('请打开华为应用市场，在「应用尝鲜」中查找 Lindo');
+        this.showToast('请打开华为应用市场，在「应用尝鲜」中查找 NEXDO');
       }
     } finally {
       this.updateChecking = false;
@@ -4069,7 +4069,7 @@ struct Index {
       if (this.currentUser !== null) {
         await this.persistCurrentUserAccount(this.currentUser);
       }
-      const req: BrowserOAuthRequest = await QrLoginCodec.generateBrowserOAuthRequest('Lindo');
+      const req: BrowserOAuthRequest = await QrLoginCodec.generateBrowserOAuthRequest('NEXDO');
       await SessionStore.savePendingBrowserOAuth(
         new PendingBrowserOAuth(req.privateKeyPem, req.nonce, req.createdAtMs)
       );
@@ -4503,7 +4503,7 @@ struct Index {
         this.qrInputText = scanned;
         await this.redeemQrText(scanned);
       } else {
-        this.qrStatusMsg = '未能从图片识别到 Lindo 登录二维码，请换一张或粘贴口令';
+        this.qrStatusMsg = '未能从图片识别到 NEXDO 登录二维码，请换一张或粘贴口令';
       }
     } catch (_err) {
       this.qrStatusMsg = '相册识图取消或未能识别到二维码';

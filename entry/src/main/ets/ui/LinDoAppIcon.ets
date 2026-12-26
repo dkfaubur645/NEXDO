@@ -529,7 +529,7 @@ export struct LinDoAppIconPage {
           }
 
           if (this.appliedBanner.length === 0) {
-            Text(this.supportsDesktopIcons ? '应用后同步更新手机桌面和 Lindo 内的图标。' : '应用后更新欢迎页和首页图标。')
+            Text(this.supportsDesktopIcons ? '应用后同步更新手机桌面和 NEXDO 内的图标。' : '应用后更新欢迎页和首页图标。')
               .fontSize(12)
               .lineHeight(17)
               .fontColor(this.palette.inkTertiary)

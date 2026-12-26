@@ -1,7 +1,7 @@
 {
   "app": {
-    "bundleName": "do.linux.lindo",
-    "vendor": "lindo",
+    "bundleName": "com.nexdo.app",
+    "vendor": "nexdo",
     "versionCode": 1001201,
     "versionName": "1.1.65",
     "icon": "$media:app_layered_image",

@@ -3,9 +3,9 @@
  */
 
 export class LinDoCopy {
-  static readonly APP_NAME: string = 'Lindo';
-  static readonly BRAND_WORD_LIN: string = 'Lin';
-  static readonly BRAND_WORD_DO: string = 'do';
+  static readonly APP_NAME: string = 'NEXDO';
+  static readonly BRAND_WORD_LIN: string = 'NEX';
+  static readonly BRAND_WORD_DO: string = 'DO';
   static readonly LINUX_DO: string = 'LINUX DO';
   static readonly THIRD_PARTY_CLIENT: string = 'LINUX DO 第三方客户端';
   static readonly SLOGAN_DOT: string = '真诚 · 友善 · 团结 · 专业';
@@ -14,8 +14,8 @@ export class LinDoCopy {
   static readonly BUILD_NUMBER: number = 201;
 
   // 欢迎页与登录
-  static readonly WELCOME_GREETING: string = '登录 Lindo';
-  static readonly WELCOME_SUBTITLE: string = '欢迎来到 Lindo · 连接 LINUX DO，发现有趣的讨论。';
+  static readonly WELCOME_GREETING: string = '登录 NEXDO';
+  static readonly WELCOME_SUBTITLE: string = '欢迎来到 NEXDO · 连接 LINUX DO，发现有趣的讨论。';
   static readonly IN_APP_WEB_LOGIN: string = '使用 Linuxdo 登录';
   static readonly BROWSER_AUTH_LOGIN: string = '浏览器授权';
   static readonly QR_SHORT_LOGIN: string = '扫码 / 口令';

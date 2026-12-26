@@ -556,7 +556,7 @@ export struct ChatToolSheet {
               this.menuEntryRow('插入日期/时间', '生成跨时区 [date=...] 标签', 'Calendar', true, () => {
                 this.onChangeMode('date');
               })
-              this.menuEntryRow('插入功能链接', '插入 Lindo 原生页面快捷入口', 'Link', true, () => {
+              this.menuEntryRow('插入功能链接', '插入 NEXDO 原生页面快捷入口', 'Link', true, () => {
                 this.onChangeMode('feature');
               })
               this.menuEntryRow('插入模板', '使用社区预设回复模板', 'FileText', true, () => {

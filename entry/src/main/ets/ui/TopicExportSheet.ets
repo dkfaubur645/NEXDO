@@ -111,7 +111,7 @@ export struct TopicExportSheet {
         return;
       }
       this.printStage = 2;
-      const name = 'Lindo-' + this.detail.id.toString() + '.pdf';
+      const name = 'NEXDO-' + this.detail.id.toString() + '.pdf';
       const adapter = this.printController.createWebPrintDocumentAdapter(name);
       const attrs: print.PrintAttributes = {};
       const task = await print.print(name, adapter, attrs, this.getUIContext().getHostContext() as common.UIAbilityContext);

@@ -105,7 +105,7 @@ export class QrLoginCodec {
       return new QrParseResult(false, null, '请输入或扫描有效的登录口令');
     }
     if (!QrLoginCodec.isQrLoginUri(trimmed)) {
-      return new QrParseResult(false, null, '不是 Lindo 登录二维码或口令');
+      return new QrParseResult(false, null, '不是 NEXDO 登录二维码或口令');
     }
     const qIdx: number = trimmed.indexOf('?');
     if (qIdx < 0) {
@@ -160,7 +160,7 @@ export class QrLoginCodec {
    * - `scopes=one_time_password` + `otp=true` + `auth_redirect=discourse://auth_redirect`（Linux.do 白名单回跳协议）。
    */
   static async generateBrowserOAuthRequest(
-    applicationName: string = 'Lindo',
+    applicationName: string = 'NEXDO',
     clientId: string = ''
   ): Promise<BrowserOAuthRequest> {
     const gen: cryptoFramework.AsyKeyGenerator = cryptoFramework.createAsyKeyGenerator('RSA2048');

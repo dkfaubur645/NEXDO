@@ -1,12 +1,12 @@
-# LinDo HarmonyOS NEXT 原生客户端
+# NEXDO · HarmonyOS NEXT 原生客户端
 
-与 `composeApp/`（Android）和 `desktop-tauri/`（macOS / Windows / Linux）并列的纯血鸿蒙原生端（ArkTS + ArkUI Stage 模型），支持 AppGallery 邀请测试和开发者自签运行。
+LINUX DO 社区的纯血鸿蒙原生客户端（ArkTS + ArkUI Stage 模型），支持 AppGallery 邀请测试和开发者自签运行。
 
-> **独立仓库说明**：本仓库源自上游 [`lucaslus/LinDo`](https://github.com/lucaslus/LinDo) 的 `feat/harmony-app` 分支（commit `3ef8d8f`，2026-12-21），仅包含原仓库的 `harmony-app/` 子目录，目录结构即本仓库根目录。协议为 MIT（见 `LICENSE`）。上游 Android / 桌面端 / 官网代码不在本仓库内，因此下文中指向 `../scripts/`、`../docs/`、`../website/` 的链接与脚本在本仓库中不适用。
+> **独立仓库说明**：NEXDO 源自上游 [`lucaslus/LinDo`](https://github.com/lucaslus/LinDo) 的 `feat/harmony-app` 分支（commit `3ef8d8f`，2026-12-21），仅包含原仓库的 `harmony-app/` 子目录，目录结构即本仓库根目录，并已改名为 NEXDO。协议为 MIT（见 `LICENSE`）。上游 Android / 桌面端 / 官网代码不在本仓库内，因此下文中指向 `../scripts/`、`../docs/`、`../website/` 的链接与脚本在本仓库中不适用。
 
 ## AppGallery 邀请测试更新
 
-`do.linux.lindo.preview` 使用独立的 [harmony-version.json](../website/public/harmony-version.json)。配置初始关闭。发布条件、配置示例、真机验收及撤回操作详见[鸿蒙测试版更新手册](../docs/harmony-preview-updates.md)。
+`com.nexdo.app.preview` 使用独立的 [harmony-version.json](../website/public/harmony-version.json)。配置初始关闭。发布条件、配置示例、真机验收及撤回操作详见[鸿蒙测试版更新手册](../docs/harmony-preview-updates.md)。
 
 ## 架构概览
 

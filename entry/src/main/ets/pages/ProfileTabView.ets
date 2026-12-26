@@ -3513,7 +3513,7 @@ export struct ProfileTabView {
 
             SettingsActionRow({
               iconName: 'InfoCircle',
-              title: '关于 Lindo',
+              title: '关于 NEXDO',
               valueText: LinDoCopy.VERSION_LABEL,
               palette: this.palette,
               onTap: () => {

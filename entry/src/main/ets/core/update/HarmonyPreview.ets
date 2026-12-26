@@ -2,7 +2,7 @@ import { asRecord } from '../model/LinuxDoModels';
 
 /** Public release metadata only. Test eligibility is always decided by AppGallery. */
 export class HarmonyPreview {
-  static readonly BUNDLE: string = 'do.linux.lindo.preview';
+  static readonly BUNDLE: string = 'com.nexdo.app.preview';
   static readonly CHANNEL: string = 'appgallery-preview';
   static readonly URL: string = 'https://lucaslus.github.io/LinDo/harmony-version.json';
   static readonly MAX_BYTES: number = 16384;

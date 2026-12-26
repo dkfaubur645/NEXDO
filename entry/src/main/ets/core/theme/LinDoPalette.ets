@@ -15,7 +15,7 @@ export function colorSchemePresetLabel(preset: ColorSchemePreset): string {
   if (preset === 'linuxdo_web') {
     return '官方网页版';
   }
-  return preset === 'soft_charcoal' ? '柔和深灰' : 'Lindo 默认';
+  return preset === 'soft_charcoal' ? '柔和深灰' : 'NEXDO 默认';
 }
 
 export type BrandThemeKey =
